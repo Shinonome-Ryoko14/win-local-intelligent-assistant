@@ -39,3 +39,24 @@
 
 # debug information files
 *.dwo
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+
+# Build output
+x64/
+x86/
+Debug/
+Release/
+
+# CMake / temp
+win-loca.*/
+out/
+
+# OS
+Thumbs.db
+
